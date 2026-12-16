@@ -11,11 +11,11 @@ description: "A military sci-fi mecha story that follows the Republic of San Mag
 
 ## The Not As Good
 
-- The use of CGI for animating mechs may be distasteful for some. Although, it is generally well done. 
-- Supporting cast doesn't have the most depth. The development is very much centered on the main characters. 
+- The use of CGI for animating mechs may be distasteful for some. Although, it is generally well done.
+- Supporting cast doesn't have the most depth. The development is very much centered on the main characters.
 
 ## Verdict
 
-9/10 Highly recommended for anyone interested in mechs or military dramas. 
+9/10 Highly recommended for anyone interested in mechs or military dramas.
 
 [← All reviews](../reviews.qmd)

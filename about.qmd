@@ -6,23 +6,23 @@ Below are my top 10 anime series, along with my rating out of ten and the number
 
 ## Chart
 
-| Title        | Rating          | Watches         |
-|:-------------|:----------------|:------------------|
-| Attack on Titan Season 3 Part 2 | 9.8 | 5 |
-| Frieren: Beyond Journey’s End | 9.8 | 3 |
-| Chainsaw Man – The Movie: Reze Arc | 9.7 | 3 |
-| Violet Evergarden: the Movie  | 9.7 | 2 |
-| Frieren: Beyond Journey’s End Season 2 | 9.6 | 1 |
-| OSHI NO KO | 9.6 | 3 |
-| Fullmetal Alchemist: Brotherhood | 9.5 | 1 |
-| OSHI NO KO Season 3 | 9.5 | 1 |
-| Your Name. | 9.5 | 2 |
-| Attack on Titan Final Season THE FINAL CHAPTERS Special 1 | 9.4 | 4 |
+| Title                                                     | Rating | Watches |
+|:----------------------------------------------------------|:-------|:--------|
+| Attack on Titan Season 3 Part 2                           | 9.8    | 5       |
+| Frieren: Beyond Journey’s End                             | 9.8    | 3       |
+| Chainsaw Man – The Movie: Reze Arc                        | 9.7    | 3       |
+| Violet Evergarden: the Movie                              | 9.7    | 2       |
+| Frieren: Beyond Journey’s End Season 2                    | 9.6    | 1       |
+| OSHI NO KO                                                | 9.6    | 3       |
+| Fullmetal Alchemist: Brotherhood                          | 9.5    | 1       |
+| OSHI NO KO Season 3                                       | 9.5    | 1       |
+| Your Name.                                                | 9.5    | 2       |
+| Attack on Titan Final Season THE FINAL CHAPTERS Special 1 | 9.4    | 4       |
 
 : My Top Anime Series
 
 ::: callout-tip
 ## Did you know?
 
-Virtually every character name in <<Frieren: Beyond Journey’s End>> is a real German word describing their personality or role. For example, Frieren means "to freeze," Himmel means "sky/heaven," Fern means "far," and Stark means "strong". There is even some [online discourse](https://www.reddit.com/r/Frieren/comments/1icqedv/frieren_as_a_german_speaking_person_is_so_strange/) about how it's a strange show to watch due to how common some of the words are. Imagine if a character is literally called "Strong".
+Virtually every character name in \<\<Frieren: Beyond Journey’s End\>\> is a real German word describing their personality or role. For example, Frieren means "to freeze," Himmel means "sky/heaven," Fern means "far," and Stark means "strong". There is even some [online discourse](https://www.reddit.com/r/Frieren/comments/1icqedv/frieren_as_a_german_speaking_person_is_so_strange/) about how it's a strange show to watch due to how common some of the words are. Imagine if a character is literally called "Strong".
 :::
