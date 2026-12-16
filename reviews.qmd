@@ -1,0 +1,13 @@
+---
+title: "Reviews"
+listing:
+  contents: "reviews/*.qmd"
+  type: grid
+  fields: [title, description]
+  grid-columns: 2
+  sort: "title asc"
+---
+
+## Selected reviews
+
+There are two short reviews I've written and chose for this profile.

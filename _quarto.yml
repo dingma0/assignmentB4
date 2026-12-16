@@ -1,22 +1,29 @@
 project:
-  output-dir: docs
   type: website
+  output-dir: docs
 
 website:
-  title: "assignmentB4"
+  title: "My Anime Profile"
+  favicon: images/ayaya.jpg
   navbar:
+    background: "#153F42"
+    foreground: "#FFFFFF"
     left:
-      - href: index.qmd
-        text: Home
-      - about.qmd
+      - text: Home
+        href: index.qmd
+      - text: About
+        href: about.qmd
+      - text: Reviews
+        menu:
+          - text: All reviews
+            href: reviews.qmd
+          - text: Review One
+            href: reviews/one.qmd
+          - text: Review Two
+            href: reviews/two.qmd
 
 format:
   html:
-    theme:
-      - cosmo
-      - brand
+    theme: flatly
     css: styles.css
-    toc: true
-
-editor: visual
-
+    toc: false

@@ -1,1 +1,17 @@
-/* css styles */
+h1, h2 { color: #153f42; }
+h2 { font-size: 1.45rem; }
+a:not(.nav-link, .navbar-brand, .dropdown-item, .btn) { color: #086860; }
+.btn-primary { background: #086860; border-color: #086860; }
+.photo-credit { margin-top: 3rem; font-size: .8rem; color: #536767; }
+
+table.table thead th {
+  background: #153f42;
+  color: white;
+  border: 0;
+}
+table.table tbody tr:nth-child(even) td { background: #edf6f4; }
+table.table :is(th, td) { padding: .75rem; }
+table.table caption { caption-side: bottom; font-size: .9rem; }
+
+.quarto-grid-item.card { border-top: 4px solid #09877b; }
+.quarto-grid-item.card:hover { box-shadow: 0 4px 16px #153f421a; }

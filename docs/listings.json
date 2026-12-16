@@ -1,0 +1,16 @@
+[
+  {
+    "listing": "/projects.html",
+    "items": [
+      "/projects/one.html",
+      "/projects/two.html"
+    ]
+  },
+  {
+    "listing": "/reviews.html",
+    "items": [
+      "/reviews/one.html",
+      "/reviews/two.html"
+    ]
+  }
+]

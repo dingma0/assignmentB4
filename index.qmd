@@ -1,11 +1,29 @@
 ---
-title: "assignmentB4"
+title: "Ding Ma"
+image: images/ayaya.jpg
+image-alt: "AYAYA"
+about:
+  template: trestles
+  image-shape: round
+  image-width: 15em
+  links:
+    - text: "{{< iconify simple-icons:anilist >}} AniList"
+      href: "https://anilist.co/user/ChickenCoopOuO/"
 ---
 
-This is a Quarto website.
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+## Welcome
 
-```{r}
-1 + 1
-```
+This is my anime profile! Here you'll find a spotlight of my favorite shows and 
+two anime reviews from me. My favorite type of anime is one that is dark and
+gritty where actions have weight and consequences. 
+
+## Current Watch List
+
+- Aoashi Season 2
+- Firefly Wedding
+- Black Clover
+- Apothecary Diaries
+- Tokyo Revengers
+
+[Read my reviews →](reviews.qmd){.btn .btn-primary}
